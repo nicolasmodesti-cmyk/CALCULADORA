@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1>Calculadora Simples</h1>
+        
+        <div class="input-group">
+            <input type="number" id="num1" placeholder="Primeiro número">
+            <input type="number" id="num2" placeholder="Segundo número">
+        </div>
+
+        <div class="buttons">
+            <button class="op-btn" data-op="soma">Soma</button>
+            <button class="op-btn" data-op="subtracao">Subtração</button>
+            <button class="op-btn" data-op="multiplicacao">Multiplicação</button>
+            <button class="op-btn" data-op="divisao">Divisão</button>
+            <button id="clear-btn">Limpar</button>
+        </div>
+
+        <div id="result-container">
+            <span>Resultado:</span>
+            <strong id="result">---</strong>
+        </div>
+        
+        <div id="error-message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
